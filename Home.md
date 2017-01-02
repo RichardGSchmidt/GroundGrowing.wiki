@@ -9,6 +9,11 @@ Screen Captures of Current Build:
 This is sphere colored based on the values of a generated seamless noise map.
 ![Color Representation of Spherical Hieghtmap](http://i.imgur.com/kYG9Xas.jpg)
 
+Everything is currently designed to be run directly from the editor, the play button does nothing.
+![Editor Functionality](http://i.imgur.com/lHxJwY7.png)
+This is by design, the goal is to build this from the ground up as a modular tool-kit for game design.
+
+
 Color height map
 ![example seamless noise map](http://i.imgur.com/CWorynh.jpg)
 

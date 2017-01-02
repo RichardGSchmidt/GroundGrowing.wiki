@@ -11,6 +11,7 @@ This is sphere colored based on the values of a generated seamless noise map.
 
 Everything is currently designed to be run directly from the editor, the play button does nothing.
 ![Editor Functionality](http://i.imgur.com/lHxJwY7.png)
+
 This is by design, the goal is to build this from the ground up as a modular tool-kit for game design.
 
 

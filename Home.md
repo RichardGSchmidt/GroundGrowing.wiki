@@ -9,13 +9,13 @@ Screen Captures of Current Build:
 This is sphere colored based on the values of a generated seamless noise map.
 ![Color Representation of Spherical Hieghtmap](http://i.imgur.com/kYG9Xas.jpg)
 
-Flat Gradient Noise Map
+Color height map
 ![example seamless noise map](http://i.imgur.com/CWorynh.jpg)
 
-The Same map using color height map indexes.
+The Same map as a grey scale noisemap.
 ![Same map as gradient noise.](http://i.imgur.com/ramxr2S.jpg)
 
-The only seams in current implementation
+Texture above, wrapped to a sphere.
 ![Image of distortion at poles](http://i.imgur.com/yAP2reP.jpg)
 
 Notice the distortion at poles, this is because of the way unity makes spheres, I'm working on my own custom sphere project to procedurally generate the sphere in a way that also matches the height map (which will eventually replace the sphere primitive used currently).

@@ -6,4 +6,4 @@ Screencaps of Current Version:
 
 ![3d Planetary Mesh](http://i.imgur.com/vhN6GB8.jpg)
 
-![Flat Terrain](http://imgur.com/a/m3MGl)
+![Flat Terrain](http://i.imgur.com/cGgR0Ku.jpg)

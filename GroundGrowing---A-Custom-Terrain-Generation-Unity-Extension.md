@@ -4,6 +4,8 @@ This is very much a work in progress, so check back later for further implementa
 
 Screencaps of Current Version:
 
-![3d Planetary Mesh](http://i.imgur.com/vhN6GB8.jpg)
+![3d Planetary Mesh](http://i.imgur.com/nN8mTkH.jpg)
 
-![Flat Terrain](http://i.imgur.com/cGgR0Ku.jpg)
+![Unlit Textures](http://i.imgur.com/juVZ4bx.jpg)
+
+![Zero Distortion At Poles](http://i.imgur.com/tvEAuoQ.jpg)
